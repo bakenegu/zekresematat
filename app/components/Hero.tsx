@@ -9,11 +9,9 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen overflow-hidden bg-slate-950">
       <div className="absolute inset-0 z-0 bg-slate-950" />
-      {/* @ts-expect-error HTMLVideoElement typings do not include loading */}
       <video
         autoPlay
         className="absolute inset-0 z-0 h-full w-full object-cover"
-        loading="eager"
         loop
         muted
         onError={() => setVideoFailed(true)}
