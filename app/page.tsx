@@ -21,7 +21,7 @@ export default function Home() {
               A place for remembrance and responsibility
             </h2>
           </div>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
                 title: "Preserve Names",
@@ -34,6 +34,10 @@ export default function Home() {
               {
                 title: "Honor Faith",
                 text: "Recognize steadfast belief and the dignity of every life taken.",
+              },
+              {
+                title: "Church Development",
+                text: "To mobilize faith, resources and community to build sustainable institutions that serve, heal and uplift.",
               },
             ].map((item) => (
               <div
@@ -96,7 +100,7 @@ export default function Home() {
         <div className="mx-auto w-full max-w-6xl px-6">
           <div className="grid gap-6 sm:grid-cols-3">
             {[
-              { label: "Martyrs Remembered", value: "21" },
+              { label: "Martyrs Remembered", value: "Dozen" },
               { label: "Month of Loss", value: "April 2015" },
               { label: "Legacy", value: "Ongoing" },
             ].map((stat) => (

@@ -30,13 +30,13 @@ export default function Hero() {
       <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/70 via-black/50 to-transparent" />
       <div className="relative z-20 flex min-h-screen flex-col items-center justify-center px-4 text-center">
         <p className="text-xs uppercase tracking-[0.4em] text-emerald-200">
-          Ethiopian Martyrs of ISIS
+          11 Years of Remembrance · Ethiopian Martyrs
         </p>
         <h1 className="mb-6 text-4xl font-bold text-white drop-shadow-2xl md:text-6xl lg:text-7xl">
           Remembering the Ethiopian Martyrs
         </h1>
         <p className="mb-8 max-w-2xl px-4 text-xl leading-relaxed text-slate-200 md:text-2xl">
-          This memorial honors Ethiopian Christians murdered by ISIS, keeping
+          This memorial honors Ethiopians murdered in Libya, keeping
           their names and stories present with reverence and care.
         </p>
         <div className="flex flex-col gap-4 sm:flex-row">

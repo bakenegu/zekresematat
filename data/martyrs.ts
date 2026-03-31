@@ -8,44 +8,37 @@ export type Martyr = {
 export const martyrs: Martyr[] = [
   {
     id: 1,
-    name: "Kedus Tesfaye",
+    name: "Eyasu Yikunoamlak",
     year: "2015",
     description:
-      "Remembered for his steadfast faith and quiet leadership within his community.",
+      "A young man from Addis Ababa who was traveling to find better opportunities. Also spelled Eyassu.",
   },
   {
     id: 2,
-    name: "Hanna Mekonnen",
+    name: "Balcha Belete",
     year: "2015",
     description:
-      "Honored as a devoted mother whose life reflected generosity and grace.",
+      "A neighbor and close friend of Eyasu. His family recognized him in the video; he was known in his community as a kind and hardworking person.",
   },
   {
     id: 3,
-    name: "Samuel Bekele",
+    name: "Tewodros Tsegaye",
     year: "2015",
     description:
-      "A young believer known for his kindness and service to those around him.",
+      "Remembered with reverence as one of the Ethiopian martyrs taken in Libya in April 2015.",
   },
   {
     id: 4,
-    name: "Liya Abebe",
+    name: "Melaku Yezezew",
     year: "2015",
     description:
-      "Remembered for her gentle spirit and commitment to her church community.",
+      "Often cited simply as Melaku, he is honored among the Ethiopian martyrs whose lives were cut short in Libya.",
   },
   {
     id: 5,
-    name: "Mulugeta Desta",
+    name: "Kedir Mohamed",
     year: "2015",
     description:
-      "A faithful friend and neighbor whose story deserves to be preserved.",
-  },
-  {
-    id: 6,
-    name: "Rahwa Girma",
-    year: "2015",
-    description:
-      "Honored for her courage, humility, and devotion to her family.",
+      "A Muslim friend of the group who refused to leave his Christian companions when the militants separated them. He chose to stay and die with them, and is honored alongside the Christian martyrs for his extraordinary loyalty and courage.",
   },
 ];
